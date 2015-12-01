@@ -1,6 +1,3 @@
-Instabug Android wiki
-======
-
 This is a promise that this wiki will be written sometime in the ~~near-~~future :smile:
 
 Development SNAPSHOTs are available in [Sonatype's `snapshots` repository][snap].
