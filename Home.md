@@ -12,14 +12,14 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabugsupport:1.7.1'
+    compile 'com.instabug.library:instabugsupport:2.4.0'
     ```
     or via Maven: (if you're that kind of person :bowtie:)
     ```xml
     <dependency>
       <groupId>com.instabug.library</groupId>
       <artifactId>instabugsupport</artifactId>
-      <version>1.7.1</version>
+      <version>2.4.0</version>
     </dependency>
     ```
 
@@ -27,16 +27,16 @@ It's as easy as "Get ready, Get set, Go".
 
     In your `Application` class add the following:
     ```
-            @Override
-            public void onCreate() {
-                super.onCreate();
-                // ...
-                Instabug
-                        .initialize(this, "<yourAppToken>")
-                        .setInvocationEvent(Instabug.IBGInvocationEvent.IBGInvocationEventShake);
-                // ...
-            }
-    ```
+                @Override
+                public void onCreate() {
+                    super.onCreate();
+                    // ...
+                    new Instabug.Builder(this, "<YOUR_APP_TOKEN>")
+                            .setInvocationEvent(IBGInvocationEvent.IBGInvocationEventFloatingButton)
+                            .build();
+                    // ...
+                }
+        ```
 
 1. <b>Go!</b>
 
