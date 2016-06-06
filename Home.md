@@ -18,7 +18,7 @@ It's as easy as "Get ready, Get set, Go".
     ```xml
     <dependency>
       <groupId>com.instabug.library</groupId>
-      <artifactId>instabugsupport</artifactId>
+      <artifactId>instabug</artifactId>
       <version>2.4.0</version>
     </dependency>
     ```
