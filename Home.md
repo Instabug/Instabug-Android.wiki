@@ -12,7 +12,7 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabugsupport:2.4.0'
+    compile 'com.instabug.library:instabug:2.4.0'
     ```
     or via Maven: (if you're that kind of person :bowtie:)
     ```xml
