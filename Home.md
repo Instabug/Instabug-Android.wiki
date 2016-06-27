@@ -12,14 +12,14 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabug:2.4.0'
+    compile 'com.instabug.library:instabug:2.5.0'
     ```
     or via Maven: (if you're that kind of person :bowtie:)
     ```xml
     <dependency>
       <groupId>com.instabug.library</groupId>
       <artifactId>instabug</artifactId>
-      <version>2.4.0</version>
+      <version>2.5.0</version>
     </dependency>
     ```
 
