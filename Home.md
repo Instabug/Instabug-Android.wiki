@@ -12,14 +12,14 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabug:2.5.0'
+    compile 'com.instabug.library:instabug:4.2.6'
     ```
     or via Maven: (if you're that kind of person :bowtie:)
     ```xml
     <dependency>
       <groupId>com.instabug.library</groupId>
       <artifactId>instabug</artifactId>
-      <version>2.5.0</version>
+      <version>4.2.6</version>
     </dependency>
     ```
 
@@ -32,7 +32,7 @@ It's as easy as "Get ready, Get set, Go".
                     super.onCreate();
                     // ...
                     new Instabug.Builder(this, "<YOUR_APP_TOKEN>")
-                            .setInvocationEvent(IBGInvocationEvent.IBGInvocationEventFloatingButton)
+                            .setInvocationEvent(InstabugInvocationEvent.SHAKE)
                             .build();
                     // ...
                 }
@@ -40,4 +40,4 @@ It's as easy as "Get ready, Get set, Go".
 
 1. <b>Go!</b>
 
-[sdk]: https://instabug.com/sdk-integration#android
+[sdk]: https://docs.instabug.com/docs/android-integration
