@@ -12,21 +12,12 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabug:4.2.6'
+    compile 'com.instabug.library:instabug:4.11.1'
     ```
-    or via Maven: (if you're that kind of person :bowtie:)
-    ```xml
-    <dependency>
-      <groupId>com.instabug.library</groupId>
-      <artifactId>instabug</artifactId>
-      <version>4.2.6</version>
-    </dependency>
-    ```
-
 1. <b>Initialising Instabug</b> (Getting set)
 
     In your `Application` class add the following:
-    ```
+    ```java
                 @Override
                 public void onCreate() {
                     super.onCreate();
