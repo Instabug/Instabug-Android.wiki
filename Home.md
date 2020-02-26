@@ -28,6 +28,6 @@ It's as easy as "Get ready, Get set, Go".
                             .build();
                     // ...
                 }
-1. <b>Go!</b>
+1. <b>Go!</b> 🚀 
 
 [sdk]: https://docs.instabug.com/docs/android-integration
