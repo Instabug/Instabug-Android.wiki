@@ -12,7 +12,7 @@ It's as easy as "Get ready, Get set, Go".
 
     Grab it via Gradle:
     ```groovy
-    compile 'com.instabug.library:instabug:4.11.1'
+    implementation 'com.instabug.library:instabug:9.0.5'
     ```
 1. <b>Initialising Instabug</b> (Getting set)
 
@@ -23,7 +23,8 @@ It's as easy as "Get ready, Get set, Go".
                     super.onCreate();
                     // ...
                     new Instabug.Builder(this, "<YOUR_APP_TOKEN>")
-                            .setInvocationEvent(InstabugInvocationEvent.SHAKE)
+                            .setInvocationEvents(InstabugInvocationEvent.FLOATING_BUTTON, InstabugInvocationEvent.SHAKE,
+                                 InstabugInvocationEvent.SCREENSHOT, InstabugInvocationEvent.TWO_FINGER_SWIPE_LEFT)
                             .build();
                     // ...
                 }
