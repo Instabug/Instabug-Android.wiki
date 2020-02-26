@@ -4,5 +4,5 @@
 
 **Miscellaneous**
 
-* [API Docs](https://instabug.com/public/android-api-reference/index.html)
+* [API Docs](https://docs.instabug.com/reference)
 * [Docs](https://docs.instabug.com/)
