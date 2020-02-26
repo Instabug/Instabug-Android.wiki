@@ -12,7 +12,7 @@ To use Instabug SNAPSHOT:
 1. Use the SNAPSHOT version
     ```groovy
     dependencies {
-        compile 'com.instabug.library:instabugsupport:1.7.2-SNAPSHOT'
+        implementation 'com.instabug.library:instabugsupport:1.7.2-SNAPSHOT'
     }
     ```
 
